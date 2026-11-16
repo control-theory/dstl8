@@ -4,9 +4,9 @@
 [![skills.sh](https://img.shields.io/badge/skills.sh-control--theory%2Fdstl8-blue)](https://skills.sh/control-theory/dstl8)
 [![Release](https://img.shields.io/github/v/release/control-theory/dstl8)](https://github.com/control-theory/dstl8/releases)
 
-Dstl8 continuous runtime feedback distills, detects, correlates, and explains problems to keep you out of debug rabbit holes. Context streams back into Claude Code, Cursor, and your dev flow. Always-on monitoring surfaces patterns, anomalies, and incidents across your full deployment chain: Supabase, Vercel, Railway, AWS, Kubernetes, OpenTelemetry, and more. Powered by Möbius agents, MCP server, and the Dstl8 CLI.
+Dstl8 is the telemetry-native AI SRE: the AI SRE that doesn’t need an observability platform. Telemetry Distillation analyzes every log, metric, and trace at the source, and Möbius, our own fine-tuned model, investigates every incident with zero alert rules, then hands the root cause and the fix to Claude Code, Cursor, Codex, or Slack. It works across Kubernetes, AWS, OpenTelemetry, and the platforms you deploy to.
 
-Try the Dstl8 CLI and TUI for __[Dstl8](https://dstl8.ai/)__ continuous runtime feedback loops. Get incidents, runtime context, log patterns, debug runtime issues, and connect AI agents to your infrastructure, all from the terminal.
+This repo holds the Dstl8 CLI, TUI, and MCP server. Set up sources, connect your AI agents, and get incidents, root cause, and telemetry patterns from the terminal.
 
 ## Quick start
 
@@ -26,11 +26,11 @@ Prefer to do it by hand? Run the steps individually:
 
 ```bash
 dstl8 signup                # create a Dstl8 account (or `dstl8 login` if you have one)
-dstl8 sources add vercel    # add a source so logs flow in
+dstl8 sources add vercel    # add a source so telemetry flows in
 dstl8 install claude-code   # connect your AI agent
 ```
 
-Once MCP is connected, your AI agent can investigate incidents, query logs, and analyze patterns through Dstl8 directly.
+Once MCP is connected, your AI agent can investigate incidents, query logs, metrics, and traces, and analyze patterns through Dstl8 directly.
 
 ## Guided setup
 
