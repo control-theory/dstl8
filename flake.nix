@@ -9,16 +9,16 @@
   outputs = { self, nixpkgs, flake-utils }:
     flake-utils.lib.eachSystem [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ] (system:
       let
-        version = "0.2.14";
+        version = "0.2.15";
 
         pkgs = nixpkgs.legacyPackages.${system};
 
         # Map Nix system strings to GoReleaser archive naming.
         platformMap = {
-          "x86_64-linux"   = { os = "linux";  arch = "amd64"; sha256 = "b9dd45af7a8f1244ee9f1e76c3ba94be00671915c62eec68534e976893fdaa69"; };
-          "aarch64-linux"  = { os = "linux";  arch = "arm64"; sha256 = "41d58397937ece880ec9c7a2eb82373671ef8f7a12c8733a716c344d0ae90f0d"; };
-          "x86_64-darwin"  = { os = "darwin"; arch = "amd64"; sha256 = "fdafe0a08794f1a4f9bb7ce3411d3e997cb68bddf07a41dafdac7a8ea38a4337"; };
-          "aarch64-darwin" = { os = "darwin"; arch = "arm64"; sha256 = "a25c2d559dfacbe812b9683a0d859ee5a0fb9c24e8fabb0a211b9e410b489f2e"; };
+          "x86_64-linux"   = { os = "linux";  arch = "amd64"; sha256 = "5764b3dbf2ab341186185eb9253d0865df9c1835a05a0e9d1eeed68441a46f42"; };
+          "aarch64-linux"  = { os = "linux";  arch = "arm64"; sha256 = "a42d0c624ffc155209abc958f8b705e3d529a42d890b17e5905fe08e213bc950"; };
+          "x86_64-darwin"  = { os = "darwin"; arch = "amd64"; sha256 = "0019589cefec20810edf6cca4e5c906ada690b4f1a6648b1034dd669c447bb0e"; };
+          "aarch64-darwin" = { os = "darwin"; arch = "arm64"; sha256 = "7c7da0a76853ebcca89671e2e4e318244c26cbd4b528c3e6f77d1d8ff30f72ef"; };
         };
 
         platform = platformMap.${system};
